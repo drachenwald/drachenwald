@@ -34,5 +34,5 @@ declare -a DisDocuments=(
 )
 
 for word in "${DisDocuments[@]}"; do
-  curl --silent -k -o _data/${word}.json "https://dis.drachenwald.sca.org/data/${word}.json"
+  curl --silent -k -o _data/${word}.json "https://dis.drachenwald.org/data/${word}.json"
 done
