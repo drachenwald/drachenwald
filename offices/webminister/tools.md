@@ -19,7 +19,7 @@ js_widgets_users:
   - central.drachenwald.org
   - duninmara.org
 centralized_datafiles_users:
-  - Drachenwald.sca.org
+  - Drachenwald.org
   - Baelfyr
 ---
 

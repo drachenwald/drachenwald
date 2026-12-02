@@ -162,4 +162,4 @@ via their webpage.
 Compiled by Etienne Fevre. Jan 2002. This document was influenced by "Seneschal 101" by Master Terafan Greydragon. I recommend each seneschal also read that document in the library section on <a href="http://www.greydragon.org" title="www.greydragon.org">www.greydragon.org</a>
 A great debt of gratitude is due to Mistress Jaella of Armida, who read and corrected this document a great many times for me. Thanks!
 Thanks also to Baron Tassilo, Master Wolfgang, Lord Lindorm, Lord Frithof, Lord Heinricus, Master Bertrik, and all those who assisted with the project.
-This document will be updated regularly and the most up to date version should be available on <a href="http://www.drachenwald.sca.org" title="http://www.drachenwald.sca.org">http://www.drachenwald.sca.org</a>. under the Seneschal's page.
+This document will be updated regularly and the most up to date version should be available on <a href="https://drachenwald.org" title="https://drachenwald.org">https://drachenwald.org</a>. under the Seneschal's page.

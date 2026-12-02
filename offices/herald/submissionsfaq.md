@@ -31,7 +31,7 @@ An SCA **device** is a heraldic insignia generally considered to signify the ind
 
 A submission to have an item (name, armory) registered in the SCA is made by a submitter (on behalf of an individual, two individuals, or a branch) using the appropriate submission form. It is processed first by the kingdom College of Heralds and then by SCA College of Arms. The outcome of the submission process is either acceptance (registration) by Laurel Sovereign of Arms or a return by either kingdom or Laurel Sovereign of Arms.
 
-* [Submitting names and heraldry in Drachenwald](https://drachenwald.sca.org/offices/herald/submittingnamesheraldry/)
+* [Submitting names and heraldry in Drachenwald](https://drachenwald.org/offices/herald/submittingnamesheraldry/)
 
 ## What does registering names or armory mean?
 
@@ -64,7 +64,7 @@ During most of our period, and in large parts of Europe, heralds as a rule had t
 
 In Drachenwald the heraldic title of the Principal Herald is **Schwarzdrachen Principal Herald** (or [first name] Schwarzdrachen). The staff heralds responsible for submissions process are called **submissions heralds**. In Drachenwald the internal submissions herald is **Edelweiss Herald** and the external submissions herald is **Albion Herald**.
 
-* [Drachenwald College of Heralds](https://drachenwald.sca.org/offices/herald/)
+* [Drachenwald College of Heralds](https://drachenwald.org/offices/herald/)
 
 # How do I get names or armory registered?
 
@@ -86,7 +86,7 @@ The completed paperwork must contain (if applicable):
 
 ## What forms do I need?
 
-All forms used in the Drachenwald submission process are available on the page [Submitting names and heraldry in Drachenwald](https://drachenwald.sca.org/offices/herald/submittingnamesheraldry/).
+All forms used in the Drachenwald submission process are available on the page [Submitting names and heraldry in Drachenwald](https://drachenwald.org/offices/herald/submittingnamesheraldry/).
 
 ### Name submission by a branch
 

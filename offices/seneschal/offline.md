@@ -16,7 +16,7 @@ During this period of time, when the majority of the Kingdoms have enacted Covid
     * At least one of the King, Queen, Prince, Princess, or (landed) Baron/Baroness, as appropriate for the event/meeting
     * Their Seneschal, or their Seneschal’s designate
     * At least one other witness, who is an SCA or affiliate member
-3. All official on-line business meetings must be announced via the on-line Kingdom calendar, at least one week prior to their date of occurrence. This can be done by using the Kingdom calendar event form ( https://drachenwald.sca.org/events/calendar-add/ ). The event announcement must include:
+3. All official on-line business meetings must be announced via the on-line Kingdom calendar, at least one week prior to their date of occurrence. This can be done by using the Kingdom calendar event form ( https://drachenwald.org/events/calendar-add/ ). The event announcement must include:
     * The title of the meeting or court
     * Date and time
     * The web link needed to join the viewing

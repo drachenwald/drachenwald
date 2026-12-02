@@ -18,7 +18,7 @@ redirect_from:
       links="local"
       bidlinks="true"
 ></div>
-<script type="text/javascript" src="https://scripts.drachenwald.sca.org/calendar/v3.0/calendar.js"></script>
+<script type="text/javascript" src="https://scripts.drachenwald.org/calendar/v3.0/calendar.js"></script>
 {% elsif jekyll.environment == "staging" %}
 <div  id="calendar"
       localevents="none"  

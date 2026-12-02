@@ -135,7 +135,7 @@ Also known as the Royal Order of the Companions of Albion, ‘the Albion’ is o
 
 The Companions of this Order have the right to display the regalia of the Order, which is ‘(Fieldless) A dragon’s claw inverted sable within and conjoined to an annulet per pale Or and gules’.  (In a ring divided vertically in two, the left half gold and the right half red, a black dragon’s paw.)
 
-[Read the story of Albion](https://drachenwald.sca.org/offices/herald/story-of-albion/)
+[Read the story of Albion](https://drachenwald.org/offices/herald/story-of-albion/)
 
 ## The Queen’s Order of Courtesy 
 
@@ -143,7 +143,7 @@ This award, given at the Queen’s discretion, but typically just once per reign
 
 The badge for this award is an Edelweiss with a red center to be worn on a pin or silver chain. (A white edelweiss with red florets.)
 
-[Read the story of the Queen’s Order of Courtesy](https://drachenwald.sca.org/offices/herald/queens-order-courtesy/)
+[Read the story of the Queen’s Order of Courtesy](https://drachenwald.org/offices/herald/queens-order-courtesy/)
 
 ## The Order of the Dragon’s Bowle 
 
