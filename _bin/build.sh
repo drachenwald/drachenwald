@@ -1,14 +1,14 @@
 #!/bin/bash
 
 # Omitted:
-# "https://scripts.drachenwald.sca.org/json/groups-special.json"
+# "https://scripts.drachenwald.org/json/groups-special.json"
 declare -a ScriptsDocuments=(
   "fullcalendar"
 )
 
 
 for word in "${ScriptsDocuments[@]}" ; do
-  curl --silent -k -o _data/${word}.json "https://scripts.drachenwald.sca.org/json/${word}.json"
+  curl --silent -k -o _data/${word}.json "https://scripts.drachenwald.org/json/${word}.json"
 done
 
 declare -a DisDocuments=(
