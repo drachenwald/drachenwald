@@ -12,7 +12,7 @@ Heralds are, first and foremost, communicators: they share information, especial
 
 An important part of the herald's role is to organise courts, working closely with the royals. While royalty are responsible for their court, they regularly delegate the work of writing up the court events to their court herald. Reporting court events is part of heraldic work.  
 
-The kingdom Chronicler publishes court reports in the newsletter, *Dragon's Tale*, and the reports also go to the Posthorn Herald, who keeps the [order of precedence](http://op.drachenwald.sca.org) up to date.  
+The kingdom Chronicler publishes court reports in the newsletter, *Dragon's Tale*, and the reports also go to the Posthorn Herald, who keeps the [order of precedence](https://op.drachenwald.org) up to date.  
 
 ## Send a court report
 
@@ -72,4 +72,4 @@ Make sure the report is as clear and complete as you can make it.
 
 Sometimes you don't know every recipient's full name, either modern or SCA. Make a best effort, but do not hold up the report for the perfect delivery. Several of the people you send your report to can help fill out the details as needed.
 
-For real-world concerns about how heralds use this particular information in the Order of Precedence, [see the privacy policy](http://op.drachenwald.sca.org/privacy).
+For real-world concerns about how heralds use this particular information in the Order of Precedence, [see the privacy policy](https://op.drachenwald.org/privacy).

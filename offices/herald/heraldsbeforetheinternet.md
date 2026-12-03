@@ -5,7 +5,7 @@ title: Before the Internet, before Google...there were heralds
 excerpt: Keeping records, and documenting noble armory
 ---
 
-__Too long; didn't read:__  Heralds keep track of the awards given by royalty in an [Order of Precedence](http://op.drachenwald.sca.org/), and help make the game better for everyone.
+__Too long; didn't read:__  Heralds keep track of the awards given by royalty in an [Order of Precedence](https://op.drachenwald.org/), and help make the game better for everyone.
 {: .notice--primary}
 
 Heralds of the middle ages were the multipurpose communication, messaging and record-keeping 'systems' of choice for the nobility.
@@ -27,7 +27,7 @@ The Drachenwald site [lists those awards the king and queen can give out]({{ bas
 
 ## Order of Precedence
 
-This information goes into the [Order of Precedence (OP, or 'oh-pee')]({{ baseurl }}{% link offices/herald/posthorn.md %}). Each kingdom keeps its own records, and [ours is kept in a searchable online database](http://op.drachenwald.sca.org/). The OP forms part of our kingdom and principality history; you can see what happened at court at a given event, and track the official recognitions given to the populace.
+This information goes into the [Order of Precedence (OP, or 'oh-pee')]({{ baseurl }}{% link offices/herald/posthorn.md %}). Each kingdom keeps its own records, and [ours is kept in a searchable online database](https://op.drachenwald.org/). The OP forms part of our kingdom and principality history; you can see what happened at court at a given event, and track the official recognitions given to the populace.
 
 If you find any mistakes (for instance, you saw an award given in court, but you can't find the record of it within a couple of weeks) you can [contact the Posthorn herald - the deputy in charge of the OP - to ask about it.](mailto:posthorn@drachenwald.sca.org)
 

@@ -5,16 +5,16 @@ title: Correcting the Order of Precedence
 excerpt: Send a correction to help keep kingdom records accurate
 ---
 
-__Too long; didn't read:__  The Posthorn Herald keeps track of the awards that the royals give out in an [Order of Precedence](http://op.drachenwald.sca.org/). If you spot a mistake, here's how to help fix it.
+__Too long; didn't read:__  The Posthorn Herald keeps track of the awards that the royals give out in an [Order of Precedence](https://op.drachenwald.org/). If you spot a mistake, here's how to help fix it.
 {: .notice--primary}
 
-The Crown decides who to recognise based on recommendations from the people of Drachenwald. You can email their Majesties, or [send a recommendation via a form online](http://op.drachenwald.sca.org/recommend).
+The Crown decides who to recognise based on recommendations from the people of Drachenwald. You can email their Majesties, or [send a recommendation via a form online](https://op.drachenwald.org/recommend).
 
 Drachenwald's [Posthorn Herald](mailto:posthorn@drachenwald.sca.org) (posthorn@drachenwald.sca.org) is responsible for keeping the order of precedence up to date.
 
 ## Order of Precedence
 
-Award information goes into the Order of Precedence (OP, or 'oh-pee'). Each kingdom keeps its own records, and [ours is kept in a searchable online database](http://op.drachenwald.sca.org/). Using the OP, you can look up:
+Award information goes into the Order of Precedence (OP, or 'oh-pee'). Each kingdom keeps its own records, and [ours is kept in a searchable online database](https://op.drachenwald.org/). Using the OP, you can look up:
 - all the awards a person has received
 - all the people who have ever received a particular award
 - the awards given by a particular king and queen, or prince and princess
@@ -28,7 +28,7 @@ The most frequent use of the order of precedence database is to check who has wh
 
 Before you write a recommendation to their Highnesses or to their Majesties, start by checking the OP, to see if the person you're recommending already has the award. If it's not listed, then you can start your message to the coronet or crown.
 
-The Crown decides who to recognise based on recommendations from the people of Drachenwald. You can email their Majesties, or [send a recommendation via a form online](http://op.drachenwald.sca.org/recommend).
+The Crown decides who to recognise based on recommendations from the people of Drachenwald. You can email their Majesties, or [send a recommendation via a form online](https://op.drachenwald.org/recommend).
 
 ## Submit a correction
 
@@ -43,7 +43,7 @@ Like medieval heralds, heralds and their records aren't perfect. Sometimes the c
 * **missing award(s)** which someone received in **another kingdom**: please send the person's name, and a link to the order of precedence for the kingdom. New arrivals to Drachenwald are welcome to tell us about themselves!
 
 * a **heraldic device** to add the [Drachenwald
-Armorial](https://op.drachenwald.sca.org/armorial) by sending an email to posthorn@drachenwald.sca.org with your device attached matching the device requirements below.
+Armorial](https://op.drachenwald.org/armorial) by sending an email to posthorn@drachenwald.sca.org with your device attached matching the device requirements below.
 
 * something else not listed: please email Posthorn to explain
 

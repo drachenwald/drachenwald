@@ -5,7 +5,7 @@ toc_label: Contents
 excerpt: How the Crown of Drachenwald honours its citizens
 ---
 
-__Too long; didn't read:__ A list of the awards and orders unique to Drachenwald, and their badges and insignia. [Click to submit a recommendation via online form](http://op.drachenwald.sca.org/recommend). Looking for images of the awards? You can find them on the [Drachenwald Google workspace](https://drive.google.com/drive/u/1/folders/1igAd_j4ntLQsYYhPPu3nMUIIA53yHjIv). 
+__Too long; didn't read:__ A list of the awards and orders unique to Drachenwald, and their badges and insignia. [Click to submit a recommendation via online form](https://op.drachenwald.org/recommend). Looking for images of the awards? You can find them on the [Drachenwald Google workspace](https://drive.google.com/drive/u/1/folders/1igAd_j4ntLQsYYhPPu3nMUIIA53yHjIv). 
 {: .notice--primary}
 
 It is the happy custom of the SCA for the Crown Rulers to recognise contributions to the kingdom with awards. They give honour to those who make our game more fulfilling by working at events and behind the scenes.  Individuals may be recognized for striving for excellence in martial combat, arts, sciences, and many other areas within the SCA.
@@ -21,10 +21,10 @@ The symbols of Drachenwald’s kingdom awards are all things that the recipients
 Drachenwalders have interpreted these regalia broadly and lovingly, so you may see many variations of these badges in wearer’s accessories, for every era of history, and to suit every persona.
  
 
-Following the historic practice of medieval heralds keeping lists of who showed up to what battle and what they wore, like a sort of medieval gossip columnist/paparazzo, we now keep an online database of who has received what, and when.  The Order of Precedence (OP) records all awards given in Drachenwald, from its earliest days.  You can search it here: [Order of Precedence (OP)](http://op.drachenwald.sca.org/)
+Following the historic practice of medieval heralds keeping lists of who showed up to what battle and what they wore, like a sort of medieval gossip columnist/paparazzo, we now keep an online database of who has received what, and when.  The Order of Precedence (OP) records all awards given in Drachenwald, from its earliest days.  You can search it here: [Order of Precedence (OP)](https://op.drachenwald.org/)
 
 
-The Crown decides who to recognise based on recommendations from the people of Drachenwald. You can email their Majesties, or [send a recommendation via a form online](http://op.drachenwald.sca.org/recommend).
+The Crown decides who to recognise based on recommendations from the people of Drachenwald. You can email their Majesties, or [send a recommendation via a form online](https://op.drachenwald.org/recommend).
 
 # Awards Given by the Crown of Drachenwald
 
