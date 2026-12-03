@@ -34,13 +34,13 @@ jobs:
         LANG: "en_US.UTF-8"
         LANGUAGE: "en_US.UTF-8" 
       run: _bin/build.sh
-    - name: Deploy site
+    - name: Build site
       env:
-        SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
-        OVH_PRIVATE: ${{ secrets.OVH_PRIVATE }}
-        WEBHOST_OVH: ${{ secrets.WEBHOST_OVH }}
-      run: _bin/deploy.sh
-    
+        LC_ALL: "C.UTF-8"
+        LANG: "en_US.UTF-8"
+        LANGUAGE: "en_US.UTF-8"
+      run: _bin/build-site.sh
+
     - name: Log in to the Container registry
       uses: docker/login-action@65b78e6e13532edd9afa3aa52ac7964289d1a9c1
       with:
